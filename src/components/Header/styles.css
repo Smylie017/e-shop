@@ -1,0 +1,25 @@
+.header {
+background-color: wheat;
+display: flex;
+align-items: center;
+padding: 10px;
+justify-content: space-between;
+}
+.countBg{
+    background: white;
+    padding: 3px 5px;
+    border-radius: 50%;
+    font-size: 9px;
+    position: absolute;
+    top: 1px;
+    right: 2px;
+}
+.search-box {
+
+}
+.search-box input {
+    padding: 12px 20px;
+    border-radius: 50px;
+    border: none;
+    width: 500px;
+}

@@ -37,8 +37,9 @@ export const setProductList = (data) => {
 };
 
 export const searchProduct = (query) => {
+  console.log(query, "query");
   return {
-    type: "search",
+    type: "searchProduct",
     query,
   };
 };

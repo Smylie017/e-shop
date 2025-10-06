@@ -9,7 +9,6 @@ import ShoppingCartIcon from "@mui/icons-material/ShoppingCart";
 const ProductList = () => {
   const products = useSelector((state) => state.productData);
   const dispatch = useDispatch();
-  console.log(products, "products");
   return (
     <div style={styles.wrapper}>
       {products.map((product) => (
